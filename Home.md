@@ -332,6 +332,8 @@ for (let i of arr) {
 
 ## ¿Cuáles son las diferencias entre const, let y var?
 
+![Diferencias](https://pbs.twimg.com/media/Fsh8Z0tWwAAG2UD.jpg)
+
 JavaScript ES6 trajo como una de sus más grandes actualizaciones nuevas formas de declarar variables: let y const; veamos junto a var, cuales son sus diferencias y cuando utilizar cada una de ellas.
 Básicos de variables var
 
@@ -475,6 +477,8 @@ Sin embargo, si estas creando un proyecto que deberá funcionar en IE9 o un nave
 [Video en YouTube](https://www.youtube.com/watch?v=a8SJJPvkGIE)
 
 ## ¿Qué es una función de flecha?
+
+![Flecha](https://edteam-media.s3.amazonaws.com/blogs/original/d7917c74-9eb9-495e-bd1f-2f9a2a6a3895.png)
 
 Una expresión de función flecha es una alternativa compacta a una expresión de función tradicional, pero es limitada y no se puede utilizar en todas las situaciones.
 
@@ -1032,6 +1036,8 @@ console.log(edad);   // 30
 console.log(ciudad); // Mazatlán
 ```
 
+![Texto alternativo](https://www.wextensible.com/temas/javascript-destructuring/ejemplos/destructuring-object.png)
+
 En este ejemplo, el objeto persona tiene tres propiedades: nombre, edad y ciudad. Utilizando la sintaxis de deconstrucción, creamos tres variables (nombre, edad y ciudad) y les asignamos los valores correspondientes del objeto persona.
 Beneficios de la deconstrucción de objetos
 
@@ -1355,6 +1361,8 @@ A lo largo de la historia, han ido apareciendo diferentes paradigmas de programa
 
 Con el paradigma de Programación Orientado a Objetos lo que buscamos es dejar de centrarnos en la lógica pura de los programas, para empezar a pensar en objetos, lo que constituye la base de este paradigma. Esto nos ayuda muchísimo en sistemas grandes, ya que en vez de pensar en funciones, pensamos en las relaciones o interacciones de los diferentes componentes del sistema.
 
+![Texto alternativo](https://profile.es/wp-content/media/POO.jpg)
+
 Un programador diseña un programa de software organizando piezas de información y comportamientos relacionados en una plantilla llamada clase. Luego, se crean objetos individuales a partir de la plantilla de clase. Todo el programa de software se ejecuta haciendo que varios objetos interactúen entre sí para crear un programa más grande.
 Claves de la Programación Orientada a Objetos
 
@@ -1469,6 +1477,8 @@ Las promesas en JavaScript no solo representan el resultado de una operación as
 
 Una promesa es un objeto que representa un valor que puede que esté disponible «ahora», en un «futuro» o que «nunca» lo esté. Como no se sabe cuándo va a estar disponible, todas las operaciones dependientes de ese valor, tendrán que posponerse en el tiempo.
 Métodos de las promesas en JavaScript
+
+![Promesa](https://lenguajejs.com/asincronia/promesas/que-son/promises.png)
 
 Aquí están algunos de los métodos más comunes que puedes utilizar:
 
